@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7FAF8"/>
+      <stop offset="1" stop-color="#E4EFE9"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="#256B50" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1040" cy="80" r="260" fill="#256B50" opacity=".08"/>
+  <g transform="translate(96 132)">
+    <rect width="92" height="92" rx="26" fill="#256B50"/>
+    <path d="M24 29h15c9 0 15 6 15 15 0 5-2 8-5 10l7 8h-8l-6-8h-6v8H24V29Zm8 6v12h7c4 0 6-2 6-6s-2-6-6-6h-7Z" fill="#fff"/>
+    <path d="M17 73h58" stroke="#9ED4BD" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="218" y="194" fill="#17231D" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="800">RepoPilot</text>
+  <text x="96" y="342" fill="#17231D" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="750">Repository intelligence,</text>
+  <text x="96" y="414" fill="#256B50" font-family="Inter,Arial,sans-serif" font-size="58" font-weight="750">without the guesswork.</text>
+  <text x="98" y="488" fill="#52645A" font-family="Inter,Arial,sans-serif" font-size="27">Open-source GitHub workflows · Transparent health scoring</text>
+  <g transform="translate(96 528)">
+    <rect width="292" height="44" rx="22" fill="#256B50"/>
+    <text x="146" y="29" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="650">Understand · Improve · Ship</text>
+  </g>
+</svg>

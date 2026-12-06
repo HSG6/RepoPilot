@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /settings
+Disallow: /workspace
+Disallow: /reports
+Disallow: /api/
+
+Sitemap: https://repopilot.dev/sitemap.xml

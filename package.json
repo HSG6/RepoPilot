@@ -1,0 +1,25 @@
+{
+  "name": "repopilot",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.17.0",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @repopilot/web dev",
+    "build": "pnpm --filter @repopilot/web build",
+    "lint": "pnpm --filter @repopilot/web lint",
+    "typecheck": "pnpm --filter @repopilot/web typecheck",
+    "test": "pnpm --filter @repopilot/web test",
+    "test:coverage": "pnpm --filter @repopilot/web test:coverage",
+    "test:e2e": "playwright test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@playwright/test": "1.54.1",
+    "@types/node": "22.15.29",
+    "prettier": "3.5.3"
+  }
+}
