@@ -10,6 +10,8 @@ from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
 
 from app.config import settings
+from app import models  # noqa: F401
+from app.database import Base, engine
 from app.dependencies import enforce_production_secrets
 from app.errors import install_error_handlers, install_middleware
 from app.rate_limit import rate_limiter
@@ -40,6 +42,10 @@ logger = logging.getLogger("repopilot")
 @asynccontextmanager
 async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
     enforce_production_secrets()
+    # Serverless deployments (e.g. Vercel) do not run the Docker entrypoint
+    # migration step. For a fresh database this creates missing tables so the
+    # app can boot; existing tables are left untouched.
+    Base.metadata.create_all(bind=engine)
     logger.info("RepoPilot API started in %s environment", settings.app_env)
     yield
 
