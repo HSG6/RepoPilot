@@ -1,6 +1,5 @@
 {
   "rewrites": [
-    { "source": "/api/(.*)", "destination": "https://api.repopilot.dev/api/$1" },
     { "source": "/(.*)", "destination": "/index.html" }
   ],
   "headers": [
